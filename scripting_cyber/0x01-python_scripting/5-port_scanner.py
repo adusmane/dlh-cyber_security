@@ -12,3 +12,4 @@ def check_port(host, port):
         return result == 0
     except Exception:
         return False
+
