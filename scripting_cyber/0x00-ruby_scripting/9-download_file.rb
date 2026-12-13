@@ -23,4 +23,3 @@ URI.open(url) do |file|
 end
 
 puts "File downloaded and saved to #{local_file_path}."
-
