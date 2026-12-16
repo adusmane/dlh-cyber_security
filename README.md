@@ -22,52 +22,72 @@ The projects focus on understanding security concepts, developing technical prob
 
 The repository includes projects and exercises related to the following areas:
 
-- **Web Application Security** – Web vulnerabilities, attack techniques, security testing, and application assessment.
-- **Network Security** – Network discovery, scanning, traffic analysis, and network fundamentals.
-- **Vulnerability Research & Exploitation** – Vulnerability identification, analysis, exploitation concepts, and security assessment.
-- **Metasploit Framework** – Auxiliary modules, automation, payload generation, and penetration-testing workflows.
-- **Programming & Scripting** – Python, Ruby, Bash, and automation for cybersecurity tasks.
-- **Digital Security Fundamentals** – Security principles, risk assessment, defensive practices, and common attack vectors.
+- **Cybersecurity Basics** – Introductory Bash tasks, shell and process/signal management, hashing and password-cracking fundamentals, and forensic methodology.
+- **Linux Security** – Auditing and hardening (`lynis`, `iptables`, `ufw`, SSH), SUID/SGID permissions, SELinux/AppArmor, and process-memory manipulation.
+- **Network Security** – Passive and active reconnaissance, Nmap host discovery and advanced enumeration, and traffic analysis.
+- **Web Application Security** – Host header injection, OWASP Top 10, Burp Suite, SQL/NoSQL injection, content discovery, file upload, IDOR, file inclusion, SSRF, command injection and XSS.
+- **Vulnerability Research & Exploitation** – Nessus and Nmap assessment of a Windows 7 target (MS17-010), Metasploit usage, and custom Metasploit modules written in Ruby.
+- **Programming & Scripting** – Ruby and Python scripts for DNS, HTTP, crawling, port scanning and password cracking, plus Bash automation.
+- **Governance, Risk & Compliance** – Security policies, threat modeling (STRIDE, DREAD), quantitative risk assessment (CVSS, FAIR) and penetration-testing contracts.
 
 ## Repository Structure
 
-Projects are organized into dedicated directories according to their respective topics and assignments.
+Each topic has its own directory; modules inside follow the platform's numbering (`0x00_...`).
+Most modules have a README describing the scripts and answers they contain.
 
 ```text
 dlh-cyber_security/
-│
-├── web_application_security/
-│   └── ...
-│
-├── vulnerability_research_exploitation/
-│   └── ...
-│
-├── network_security/
-│   └── ...
-│
-├── programming/
-│   └── ...
- -- etc 
-│
-├── README.md
-└── ...
+├── cybersecurity_basics/                  # intro, shell basics, forensics, crypto, processes & signals
+├── linux_security/                        # security basics, permissions, MAC, network protocols, buffer overflow
+├── network_security/                      # passive/active recon, Nmap, traffic analysis, CTF
+├── web_application_security/              # web fundamentals through XSS (0x00 - 0x0C)
+├── vulnerability_research_exploitation/   # Windows 7 assessment, Metasploit basics and scripting
+├── scripting_cyber/                       # Ruby (0x00) and Python (0x01) scripting
+├── privilege_escalation_security_shells/  # shells and privilege escalation labs
+├── security_policy_analysis/              # policy drafting (AUP, password, incident response, data classification)
+├── threat-modeling-fundamentals/          # STRIDE / DREAD threat models for four systems
+├── Pentesting_Contracts/                  # rules of engagement, scope, compliance
+├── csacademy3rdpart/                      # interview preparation material
+├── risk0.md ... risk6.md                  # risk assessment series (see below)
+├── *.pdf, nessus                          # Nessus lab reports
+└── README.md
 ```
 
-*The directory structure evolves as new projects and assignments are completed.*
+### Risk assessment series
+
+| File | Topic |
+|---|---|
+| `risk0.md` | Risk fundamentals: SLE/ALE for a SQL injection vulnerability at TechCorp |
+| `risk1.md` | SecureBank online-banking risk register |
+| `risk2.md` | CVSS v3.1 assessment and financial metrics |
+| `risk3.md` | Risk evaluation with cost-benefit analysis |
+| `risk4.md` | FAIR quantitative analysis of data breach risk |
+| `risk5.md` | Defense-in-depth mitigation plan for SQL injection |
+| `risk6.md` | Executive quarterly risk dashboard |
+
+### Nessus lab reports (PDF, repository root)
+
+- Web Application Scan on DVWA – Nessus Essentials Report
+- Lab Report: Credentialed Scan & Local System Audit
+- Nessus Basic Network Scan vs Web Application Tests – Comparative Analysis
+- Remediation, Re-scan & Risk Reporting – Metasploitable 2
 
 ## Tools & Technologies
 
-Technologies and tools explored throughout the projects include:
+Tools used across the scripts and reports in this repository:
 
 | Category | Tools & Technologies |
 |---|---|
-| Operating Systems | Kali Linux, Linux |
-| Programming | Python, Ruby, Bash |
-| Security Testing | Burp Suite, Nmap |
-| Exploitation | Metasploit Framework |
-| Vulnerability Assessment | Nessus, CVSS |
+| Operating Systems | Kali Linux, Linux (Debian/Ubuntu and RHEL-family concepts), Windows 7 lab VM |
+| Programming | Bash, Python 3 (`requests`, `beautifulsoup4`, `dnspython`, `socket`), Ruby |
+| Network Scanning & Recon | Nmap, `subfinder`, `whois`, `dig`/`nslookup`, `tcpdump`, `hping3` |
+| Web Security | Burp Suite, `curl` |
+| Password Cracking & Crypto | John the Ripper, hashcat, OpenSSL, `sha*sum` |
+| Exploitation | Metasploit Framework, `msfvenom` |
+| Vulnerability Assessment | Nessus, Lynis, CVSS, FAIR |
+| Hardening & Access Control | `iptables`, `ufw`, `sshd_config`, SELinux, AppArmor |
 | Development | Git, GitHub, Visual Studio Code |
-| Networking | TCP/IP, DNS, VPN, OpenVPN |
+| Networking | TCP/IP, DNS, TLS, VPN, OpenVPN |
 
 ## Learning Objectives
 

@@ -1,17 +1,23 @@
-Linux, Shell, basics
+# Shell Basics
 
-To be able to do the tasks , must make a quizz . The quizz must be done with 100% , but if you dont answer correclty no worried , the wrong one are marked with red and can be re-done .
+Six one-line Bash scripts covering navigation and listing. A quiz must be solved on the
+platform before the tasks unlock (100% required; wrong answers can be redone); the tasks
+themselves can be passed with 80%.
 
-Short task summary:
-- change to home directory
-- list files in long format
-- show hidden files
-- go to previous directory
-- list current, parent, and /boot
-- copy newer HTML files to parent
+| File | Command | Purpose |
+|---|---|---|
+| `0-bring_me_home` | `cd ~` | Go to the home directory |
+| `1-listfiles` | `ls -l` | List files in long format |
+| `2-listmorefiles` | `ls -la` | Same, including hidden files |
+| `3-back` | `cd -` | Return to the previous directory |
+| `4-lists` | `ls -la . .. /boot` | List the current directory, its parent and `/boot` |
+| `5-copy_html` | `cp -u *.html ..` | Copy only new/updated `.html` files to the parent directory |
 
-The tasks are easy as there is documentation attached to the project.
+## Note on `cd`
 
-Can be passed with 80%
+Scripts run in a child shell, so `0-bring_me_home` and `3-back` do not change the
+directory of the shell that launched them. To keep the effect, source them:
 
-
+```bash
+. ./0-bring_me_home
+```
