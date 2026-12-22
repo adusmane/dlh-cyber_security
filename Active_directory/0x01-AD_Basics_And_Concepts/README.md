@@ -1,6 +1,6 @@
 # Active Directory – Basics and Concepts
 
-## Overview
+## Overview:
 
 This directory contains hands-on Active Directory enumeration exercises focused on discovering hidden information in domain objects, user accounts, security groups, and the Windows Registry.
 
